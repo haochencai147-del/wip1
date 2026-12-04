@@ -1,0 +1,19 @@
+{
+  "profile": "verified before larger visual yaw and tilt motion",
+  "yaw": {
+    "min_angle": 82.0,
+    "max_angle": 98.0,
+    "auto_min_angle": 82.0,
+    "auto_max_angle": 98.0,
+    "speed_dps": 6.0,
+    "acceleration_dps2": 16.0
+  },
+  "tilt": {
+    "min_angle": 85.0,
+    "max_angle": 95.0,
+    "auto_min_angle": 85.5,
+    "auto_max_angle": 94.5,
+    "speed_dps": 5.0,
+    "acceleration_dps2": 12.0
+  }
+}

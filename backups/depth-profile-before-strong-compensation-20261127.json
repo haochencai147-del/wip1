@@ -1,0 +1,32 @@
+{
+  "distance_control.depth": {
+    "window_seconds": 0.45,
+    "change_threshold_cm": 3.0,
+    "max_change_cm": 20.0,
+    "sensitivity": 1.25,
+    "min_offset_degrees": 1.2,
+    "max_offset_degrees": 5.0,
+    "approach_angle_sign": 1,
+    "cooldown_seconds": 1.5
+  },
+  "screens.screen-1.axes.depth": {
+    "device": "arm_small",
+    "automatic_enabled": true,
+    "center_angle": 90.0,
+    "min_angle": 85.0,
+    "max_angle": 95.0,
+    "auto_min_angle": 85.0,
+    "auto_max_angle": 95.0,
+    "speed_dps": 5.0,
+    "acceleration_dps2": 14.0,
+    "direction_sign": 1,
+    "input_gain": 1.35,
+    "angle_mapping_gain": 1.25,
+    "mechanical_compensation": {
+      "enabled": true,
+      "input_gain": 1.4,
+      "angle_gain": 1.25,
+      "deadband_degrees": 0.35
+    }
+  }
+}

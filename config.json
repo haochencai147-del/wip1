@@ -1,0 +1,57 @@
+{
+  "esp_base_url": "http://192.168.4.1",
+  "serial": {
+    "port": "auto",
+    "baud": 115200,
+    "timeout_seconds": 0.25
+  },
+  "osc": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 7000
+  },
+  "servo": {
+    "centers": {
+      "arm_big": 90,
+      "arm_small": 90,
+      "gripper": 90
+    },
+    "limits": {
+      "arm_big": [85, 95],
+      "arm_small": [85, 95],
+      "gripper": [85, 95]
+    },
+    "degrees_per_second": {
+      "arm_big": 5.0,
+      "arm_small": 5.0,
+      "gripper": 5.0
+    },
+    "http_min_interval_seconds": 0.06
+  },
+  "distance": {
+    "channel": "arm_big",
+    "enter_cm": 30.0,
+    "leave_cm": 35.0,
+    "left_angle": 87,
+    "right_angle": 93,
+    "median_window": 5,
+    "valid_min_cm": 2.0,
+    "valid_max_cm": 400.0,
+    "cooldown_seconds": 3.0
+  },
+  "sound": {
+    "enabled": false,
+    "channels": ["arm_small", "gripper"],
+    "calibration_seconds": 5.0,
+    "baseline_alpha": 0.02,
+    "polarity": "positive",
+    "ordinary_delta": 35.0,
+    "strong_delta": 120.0,
+    "cooldown_seconds": 3.0,
+    "poses": {
+      "forward": {"arm_small": 4, "gripper": -4},
+      "backward": {"arm_small": -4, "gripper": 4},
+      "vertical": {"arm_small": 5, "gripper": 5}
+    }
+  }
+}

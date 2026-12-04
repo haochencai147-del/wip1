@@ -1,0 +1,9 @@
+{
+  "profile": "A0 settings before normal-speech sensitivity tuning",
+  "activity_threshold_adc": 6.0,
+  "loud_delta_adc": 35.0,
+  "baseline_alpha": 0.01,
+  "movement_update_seconds": 0.25,
+  "servo_noise_holdoff_seconds": 0.45,
+  "servo_noise_scope": "all servo commands"
+}

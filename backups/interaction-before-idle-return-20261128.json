@@ -1,0 +1,8 @@
+{
+  "profile": "verified interaction before automatic idle return",
+  "yaw_range": [78.0, 102.0],
+  "depth_range": [75.0, 105.0],
+  "tilt_range": [82.0, 98.0],
+  "sound_source": "arduino_a0",
+  "idle_return": "disabled"
+}

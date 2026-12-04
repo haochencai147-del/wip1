@@ -1,0 +1,13 @@
+{
+  "profile": "before Arduino A0 tilt and yaw range expansion",
+  "yaw": {
+    "min_angle": 85.0,
+    "max_angle": 95.0,
+    "auto_min_angle": 85.5,
+    "auto_max_angle": 94.5,
+    "speed_dps": 6.0,
+    "acceleration_dps2": 16.0
+  },
+  "voice_source": "silero computer audio input",
+  "arduino_sound_sample_interval_ms": 60
+}

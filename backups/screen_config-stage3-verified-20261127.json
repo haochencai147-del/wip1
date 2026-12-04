@@ -1,0 +1,133 @@
+{
+  "sensor_sources": [
+    {
+      "id": "arduino-1",
+      "type": "arduino_csv",
+      "port": "/dev/cu.usbserial-1130",
+      "baud": 115200,
+      "timeout_seconds": 0.25
+    }
+  ],
+  "distance_control": {
+    "valid_min_cm": 2.0,
+    "valid_max_cm": 400.0,
+    "median_window": 5,
+    "yaw": {
+      "near_cm": 30.0,
+      "far_cm": 35.0,
+      "cooldown_seconds": 3.0
+    },
+    "depth": {
+      "window_seconds": 0.45,
+      "change_threshold_cm": 4.0,
+      "max_change_cm": 25.0,
+      "sensitivity": 1.0,
+      "min_offset_degrees": 1.0,
+      "max_offset_degrees": 4.0,
+      "approach_angle_sign": 1,
+      "cooldown_seconds": 1.5
+    }
+  },
+  "voice_control": {
+    "enabled": true,
+    "input_device": null,
+    "sample_rate": 16000,
+    "frame_samples": 512,
+    "latency": "low",
+    "vad_threshold": 0.65,
+    "speech_start_frames": 3,
+    "speech_end_frames": 8,
+    "volume_floor_dbfs": -48.0,
+    "volume_ceiling_dbfs": -22.0,
+    "volume_sensitivity": 1.0,
+    "volume_smoothing": 0.2,
+    "movement_update_seconds": 0.15,
+    "servo_noise_holdoff_seconds": 0.45,
+    "quiet_voice_angle": 86.0,
+    "loud_voice_angle": 94.0
+  },
+  "misreading": {
+    "seed": 20261127,
+    "data_misreading": {
+      "enabled": true,
+      "distance_reference_cm": 60.0,
+      "distance_bias_cm": 2.0,
+      "distance_scale": 1.0,
+      "distance_direction_sign": 1,
+      "distance_flip_probability": 0.0,
+      "voice_probability_bias": 0.0,
+      "voice_volume_bias": 0.04,
+      "voice_invert_probability": 0.0,
+      "allow_false_voice": false,
+      "false_voice_threshold": 0.85
+    },
+    "error_amplification": {
+      "enabled": true,
+      "distance_deviation_gain": 1.1,
+      "distance_delta_gain": 1.5,
+      "voice_volume_gain": 1.2
+    },
+    "error_accumulation": {
+      "enabled": true,
+      "distance_gain_per_second": 0.04,
+      "distance_decay_per_second": 0.15,
+      "distance_max_cm": 5.0,
+      "distance_delta_coupling": 0.15,
+      "voice_gain_per_second": 0.05,
+      "voice_decay_per_second": 0.2,
+      "voice_max": 0.15
+    },
+    "delayed_response": {
+      "enabled": true,
+      "distance_seconds": 0.35,
+      "voice_seconds": 0.35
+    }
+  },
+  "http_min_interval_seconds": 0.06,
+  "screens": [
+    {
+      "id": "screen-1",
+      "enabled": true,
+      "esp_base_url": "http://192.168.4.1",
+      "sensor_source": "arduino-1",
+      "axes": {
+        "yaw": {
+          "device": "arm_big",
+          "automatic_enabled": true,
+          "center_angle": 90.0,
+          "min_angle": 85.0,
+          "max_angle": 95.0,
+          "auto_min_angle": 86.0,
+          "auto_max_angle": 94.0,
+          "speed_dps": 5.0,
+          "acceleration_dps2": 12.0,
+          "direction_sign": 1
+        },
+        "depth": {
+          "device": "arm_small",
+          "automatic_enabled": true,
+          "center_angle": 90.0,
+          "min_angle": 85.0,
+          "max_angle": 95.0,
+          "auto_min_angle": 86.0,
+          "auto_max_angle": 94.0,
+          "speed_dps": 4.0,
+          "acceleration_dps2": 10.0,
+          "direction_sign": 1
+        },
+        "tilt": {
+          "device": "gripper",
+          "automatic_enabled": true,
+          "center_angle": 90.0,
+          "min_angle": 85.0,
+          "max_angle": 95.0,
+          "auto_min_angle": 86.0,
+          "auto_max_angle": 94.0,
+          "speed_dps": 4.0,
+          "acceleration_dps2": 10.0,
+          "direction_sign": 1
+        }
+      }
+    }
+  ]
+}
